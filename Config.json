@@ -1,0 +1,43 @@
+{
+    "Server" : {
+        "serverType" : "blue",
+        "defaultPort" : "3001"
+    },
+    "Discord" : {
+        "clientToken" : "MTI2MDM3MDg5Nzc1NjQ5MTg0Nw.GeP5dY.gZTYyEIE_c3Ht8iljMsgKX7aYx5uzvukti5lQo",
+        "logChannelId" : "1260370793741811843",
+        "status" : {
+            "text" : "download.bohnice.wtf"
+        },
+        "developerId" : "900801159424512020"
+    },
+    "Colors" : {
+        "GreenServer" : 82,
+        "BlueServer" : 69,
+        "Discord" : 141,
+        "YouTube" : 196,
+        "Spotify" : 46,
+        "SoundCloud" : 202,
+        "Mongo" : 46
+    },
+    "EmbedColors" : {
+        "default" : "5865f2",
+        "error" : "ff0000"
+    },
+    "Platforms" : {
+        "youtube.com/watch" : "YouTubeVideo",
+        "youtu.be" : "YouTubeVideo",
+        "youtube.com/playlist" : "YouTubePlaylist",
+        "youtube.com/channel/" : "YouTubeChannel",
+        "youtube.com/shorts/" : "YouTubeShorts",
+        "music.youtube.com/watch" : "YouTubeMusicVideo",
+        "music.youtube.com/playlist" : "YouTubeMusicPlaylist",
+        "music.youtube.com/channel" : "YouTubeMusicChannel",
+        "on.soundcloud.com" : "SoundCloudTrack",
+        "open.spotify.com/track" : "SpotifyTrack"
+    },
+    "Spotify" : {
+        "clientId" : "f7ca50dbbfd94435b7cc320360a7da55",
+        "clientSecret" : "2944aa4e636c4160b7f6f4acf94d5023"
+    }
+}

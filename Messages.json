@@ -1,0 +1,40 @@
+{
+    "Global" : {
+        "INVALID_URL" : "Invalid URL. Please make sure you've pasted it correctly!",
+        "INVALID_KEY" : "Invalid key.",
+        "INVALID_ID" : "Invalid ID. Are you sure that you have received stream ID?",
+        "INVALID_PARAMETERS" : "Invalid parameters. Please correct the parameters!",
+        "INVALID_REQUEST" : "This request is not formatted correctly.",
+        "INVALID_USER_KEY" : "Invalid user key. Make sure you're using a valid user key.",
+        "KEY_SUSPENDED" : "This user has been suspended on this page.",
+        "PLATFORM_TEMP_DISABLED" : "This platform is temporarily disabled. Details: {reason}",
+        "SESSION_LOCKED" : "This stream is already in use.",
+        "USER_NOT_FOUND" : "User not found."
+    },
+    "Spotify" : {
+        "DOWNLOAD_BROKE" : "An unexpected error occurred during download and we had to cancel it... Error has been reported to developers!",
+        "DOWNLOAD_ERROR" : "For some reason we couldn't download the track you've requested... Error has been reported to developers!",
+        "LOCAL_FILE" : "This file is local and we can't access it!",
+        "TRACK_ID_MISSING" : "It looks like ID of the track is missing. Have you pasted it right?",
+        "UNAVAILABLE_TRACK" : "This track is not available and we can't find it!",
+        "UNSUPPORTED_TYPE" : "We don't support this content! Make sure you are downloading track."
+    },
+    "YouTube" : {
+        "DOWNLOAD_BROKE" : "An unexpected error occurred during download and we had to cancel it... Error has been reported to developers!",
+        "DOWNLOAD_ERROR" : "For some reason we couldn't download the video you've requested... Error has been reported to developers!",
+        "STREAM_KEY_INVALID" : "This key is invalid.",
+        "HEAD_BROKE" : "Error while fetching one of streams: {error}",
+        "LIVE_STREAMS_UNSUPPORTED" : "Live streams are not supported right now!",
+        "PAID_CONTENT" : "This video is Premium-Only! You can't download it.",
+        "PRIVATE_VIDEO" : "This video is private, so we can't access it!",
+        "STREAM_NOT_FOUND" : "We can't find any stream that matches your settings! Please try again.",
+        "UNAVAILABLE_VIDEO" : "This video is unavailable and we can't access it!",
+        "VIDEO_ID_MISSING" : "It looks like ID of the video is missing. Have you pasted it right?"
+    },
+    "SoundCloud" : {
+        "LINK_INVALID" : "We received an invalid link from SoundCloud's API. Please try again.",
+        "LINK_NOT_FOUND" : "We didn't receive link from SoundCloud to the track. Please try again.",
+        "REQUEST_FAILED" : "Our request to SoundCloud's API failed. Please try again.",
+        "TRACK_ID_MISSING" : "It looks like ID of the track is missing. Have you pasted it right?"
+    }
+}
